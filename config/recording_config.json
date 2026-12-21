@@ -1,0 +1,13 @@
+{
+  "classes": [
+    "disgust",
+    "happiness",
+    "others",
+    "repression",
+    "surprise"
+  ],
+  "index_digits": 3,
+  "start_index": 0,
+  "separator": "_",
+  "total_trials": 75
+}
